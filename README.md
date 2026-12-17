@@ -62,6 +62,7 @@ A search usually takes a few minutes. It can run up to 30 web searches and read 
 
 The app works well as a personal tool, but it has clear limits and plenty of room to grow:
 
+- **Not deployed yet.** For now, the app runs only on your own computer (`npm start`, then http://localhost:3000). A hosted version is planned and will be live soon, so you'll be able to use it from any browser without installing anything.
 - **Needs paid API access.** Every search calls the Claude API. Without a key or an `ant auth login` sign-in, searches don't run. A free mode that builds ready-made search links for Google Flights, Kayak and the award sites would make the app useful at no cost.
 - **Relies on web search, not booking APIs.** Prices come from what the agent can find and read on public pages. Many fares and award seats only show up after a live search on an airline's site, so results can miss deals or be out of date. Connecting to real fare, hotel and car-rental data feeds would make prices more accurate and complete.
 - **Slow and variable cost per search.** A search takes a few minutes and can read dozens of pages. Caching repeat lookups, searching flights, hotels and cars in parallel, and a "quick" mode with fewer searches would cut both time and cost.
